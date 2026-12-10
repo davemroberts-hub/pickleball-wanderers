@@ -13,3 +13,29 @@
 /guides/seattle-1.html  /guides/seattle    301
 /algarve                /guides/algarve    301
 /algarve.html           /guides/algarve    301
+
+# Old .html addresses -> clean guide URLs (stops Google indexing two copies of each guide)
+/guides/algarve.html  /guides/algarve  301!
+/guides/antalya.html  /guides/antalya  301!
+/guides/bangkok.html  /guides/bangkok  301!
+/guides/bengaluru.html  /guides/bengaluru  301!
+/guides/boston.html  /guides/boston  301!
+/guides/burlington.html  /guides/burlington  301!
+/guides/danang.html  /guides/danang  301!
+/guides/edmonton.html  /guides/edmonton  301!
+/guides/goa.html  /guides/goa  301!
+/guides/hampshire.html  /guides/hampshire  301!
+/guides/hua-hin.html  /guides/hua-hin  301!
+/guides/leeds.html  /guides/leeds  301!
+/guides/macau.html  /guides/macau  301!
+/guides/malaga.html  /guides/malaga  301!
+/guides/montreal.html  /guides/montreal  301!
+/guides/negombo.html  /guides/negombo  301!
+/guides/puerto-vallarta.html  /guides/puerto-vallarta  301!
+/guides/pune.html  /guides/pune  301!
+/guides/rota.html  /guides/rota  301!
+/guides/seattle.html  /guides/seattle  301!
+/guides/sheffield.html  /guides/sheffield  301!
+/guides/vancouver.html  /guides/vancouver  301!
+/guides/wrexham.html  /guides/wrexham  301!
+/guides/york.html  /guides/york  301!
