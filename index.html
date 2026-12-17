@@ -39,6 +39,14 @@
   .data-teaser .stat-value{ font-size:22px; font-weight:500; display:block; color:var(--ink); }
   .data-teaser .stat-label{ font-family:'IBM Plex Mono', monospace; font-size:10px; text-transform:uppercase; letter-spacing:0.03em; color:var(--ink-soft); display:block; margin-top:2px; }
   @media (max-width:520px){ .data-teaser{ grid-template-columns:1fr; } }
+  .nav-links a{ white-space:nowrap; }
+  @media (max-width:1240px){ .nav-links{ gap:20px; font-size:13.5px; } }
+  .hero-actions{ flex-wrap:wrap; row-gap:14px; }
+  .latest-news{ display:flex; flex-wrap:wrap; align-items:center; gap:10px 16px; margin-top:18px; padding:14px 20px; border:1px solid var(--line); border-radius:var(--radius, 6px); background:var(--paper-2); color:var(--ink); text-decoration:none; font-size:14.5px; line-height:1.45; transition:border-color .15s ease; }
+  .latest-news:hover{ border-color:var(--ink); }
+  .latest-news .latest-tag{ font-size:10.5px; letter-spacing:0.08em; text-transform:uppercase; color:#fff; background:var(--gold); padding:3px 8px; border-radius:2px; }
+  .latest-news span:nth-child(2){ flex:1 1 320px; }
+  .latest-news .latest-link{ font-size:12px; color:var(--court); }
 </style>
 <script type="application/ld+json">
 {
@@ -97,27 +105,25 @@
         <div class="tag">NO FIXED COURT · SINCE 2023</div>
       </div>
       <nav class="nav-links">
-        <a href="#guides">Guides</a>
+        <a href="/guides/">Guides</a>
         <a href="#route">The route</a>
-        <a href="#film">Film &amp; analysis</a>
         <a href="/analysis/">The data</a>
         <a href="/ladder/">Ladder</a>
         <a href="/tournament/">Tournaments</a>
         <a href="/game/">Play the game</a>
         <a href="#partner">Partner with us</a>
-        <a href="#follow">Follow along</a>
       </nav>
-      <a class="nav-cta" href="#follow">Follow the journey</a>
+      <a class="nav-cta" href="https://instagram.com/pickleballwanderers" target="_blank" rel="noopener">Follow the journey</a>
       <button class="nav-toggle" onclick="document.getElementById('mobileMenu').classList.toggle('open')" aria-label="Toggle menu">☰</button>
     </div>
     <nav class="mobile-menu" id="mobileMenu">
-      <a href="#guides">Guides</a>
+      <a href="/guides/">Guides</a>
       <a href="#route">The route</a>
       <a href="#film">Film &amp; analysis</a>
       <a href="/analysis/">The data</a>
       <a href="/ladder/">Ladder</a>
-        <a href="/tournament/">Tournaments</a>
-        <a href="/game/">Play the game</a>
+      <a href="/tournament/">Tournaments</a>
+      <a href="/game/">Play the game</a>
       <a href="#partner">Partner with us</a>
       <a href="#follow">Follow along</a>
     </nav>
@@ -129,12 +135,12 @@
       <h1>We chase the best pickleball courts, wherever they are.</h1>
       <p class="hero-sub">Two paddles, one carry-on, and a habit of finding the best pickleball in every city we land in. We play, we film every match, and we run it through AI to see what the footage won't tell you at first glance.</p>
       <div class="hero-actions">
-        <a class="btn-primary" href="#follow">Follow the journey</a>
-        <span class="hint">New courts, new footage, most weeks.</span>
+        <a class="btn-primary" href="/guides/">Browse 24 city guides</a>
+        <a class="match-link" href="https://instagram.com/pickleballwanderers" target="_blank" rel="noopener">Follow the journey on Instagram →</a>
       </div>
     </div>
     <div class="hero-photo">
-      <img src="images/hero-courtside.jpg" alt="Dave and his partner courtside at The Edge Pickleball" loading="eager" fetchpriority="high" width="1200" height="1161">
+      <img src="images/hero-courtside.jpg" alt="Dave and Louise courtside at The EDGE, South Burlington, Vermont" loading="eager" fetchpriority="high" width="1200" height="1161">
       <p class="hero-photo-cap">Every stop gets the same treatment: find the local players, get on court, roll camera, and break the tape down afterward.</p>
     </div>
   </section>
@@ -165,6 +171,12 @@
     </div>
   </div>
 
+  <a class="latest-news" href="/guides/antalya">
+    <span class="latest-tag mono">Latest</span>
+    <span>Dave won gold in the 3.5 50+ division at the European Open, Ali Bey Club Manavgat, Antalya — November 2026.</span>
+    <span class="latest-link mono">Antalya guide →</span>
+  </a>
+
   <section class="section" id="guides">
     <div class="section-head">
       <h2>Featured City Guides</h2>
@@ -180,7 +192,7 @@
       <a class="guide-teaser" href="/guides/boston">
         <div class="teaser-media"><img src="images/thumbs/boston-picklebos.jpg" alt="Pickleball in Boston" loading="lazy" width="720" height="540"></div>
         <div class="guide-top"><h3>Boston</h3><span class="country mono">USA</span></div>
-        <p>One of our most closely analysed stops — the full AI breakdown of a match played here is on the guide page.</p>
+        <p>PickleBOS Charlestown: 10 indoor courts and ability-split open play from $20 — Dave found plenty of games around the 4.0 level.</p>
         <span class="read-more">Read the guide →</span>
       </a>
       <a class="guide-teaser" href="/guides/edmonton">
@@ -208,7 +220,7 @@
         <span class="read-more">Read the guide →</span>
       </a>
     </div>
-    <a href="/guides/" class="hint" style="display:inline-block; margin-top:20px;">→ Browse all 22 city guides</a>
+    <a href="/guides/" class="hint" style="display:inline-block; margin-top:20px;">→ Browse all 24 city guides</a>
   </section>
 
   <section class="section" id="pillars">
@@ -308,11 +320,11 @@
         <div class="rating-card">
           <div class="rating-top">
             <span class="label">DUPR rating</span>
-            <span class="value mono">3.6 → 4.0</span>
+            <span class="value mono">3.7 → 4.0</span>
           </div>
-          <div class="rating-bar"><div class="fill"></div></div>
+          <div class="rating-bar"><div class="fill" style="width:85%;"></div></div>
           <div class="rating-foot">
-            <span>CURRENT: 3.6</span>
+            <span>CURRENT: 3.7</span>
             <span>TARGET: 4.0</span>
           </div>
         </div>
@@ -334,7 +346,7 @@
     </div>
     <div class="cta-row" style="margin-top:22px; display:flex; flex-wrap:wrap; gap:18px; align-items:center;">
       <a class="btn-primary" href="/analysis/">Explore the data</a>
-      <a class="match-link" href="/stories/what-ai-analysis-taught-us">Read the story: what 160 filmed games taught us →</a>
+      <a class="match-link" href="/stories/what-ai-analysis-taught-us">Read the story: how AI analysis changed our game →</a>
     </div>
   </section>
 
@@ -378,10 +390,12 @@
   <footer class="site-footer">
     <span>© Pickleball Wanderers</span>
     <div class="foot-links">
-      <a href="#guides">Guides</a>
+      <a href="/guides/">All city guides</a>
       <a href="#route">The route</a>
-      <a href="#film">Film &amp; analysis</a>
       <a href="/analysis/">The data</a>
+      <a href="/stories/what-ai-analysis-taught-us">Our AI story</a>
+      <a href="/ladder/">Ladder</a>
+      <a href="/tournament/">Tournaments</a>
       <a href="#partner">Partner with us</a>
       <a href="https://thepickleballwise.com/pickleball-places-to-play/" target="_blank" rel="noopener">Find more places to play</a>
       <a href="https://instagram.com/pickleballwanderers" target="_blank" rel="noopener">Instagram</a>
