@@ -42,6 +42,8 @@
   .nav-links a{ white-space:nowrap; }
   @media (max-width:1240px){ .nav-links{ gap:20px; font-size:13.5px; } }
   .hero-actions{ flex-wrap:wrap; row-gap:14px; }
+  .about-photo{ width:100%; max-width:360px; border-radius:var(--radius, 6px); display:block; }
+  #about .col p{ margin-bottom:14px; }
   .latest-news{ display:flex; flex-wrap:wrap; align-items:center; gap:10px 16px; margin-top:18px; padding:14px 20px; border:1px solid var(--line); border-radius:var(--radius, 6px); background:var(--paper-2); color:var(--ink); text-decoration:none; font-size:14.5px; line-height:1.45; transition:border-color .15s ease; }
   .latest-news:hover{ border-color:var(--ink); }
   .latest-news .latest-tag{ font-size:10.5px; letter-spacing:0.08em; text-transform:uppercase; color:#fff; background:var(--gold); padding:3px 8px; border-radius:2px; }
@@ -111,7 +113,7 @@
         <a href="/ladder/">Ladder</a>
         <a href="/tournament/">Tournaments</a>
         <a href="/game/">Play the game</a>
-        <a href="#partner">Partner with us</a>
+        <a href="#partner">Work with us</a>
       </nav>
       <a class="nav-cta" href="https://instagram.com/pickleballwanderers" target="_blank" rel="noopener">Follow the journey</a>
       <button class="nav-toggle" onclick="document.getElementById('mobileMenu').classList.toggle('open')" aria-label="Toggle menu">☰</button>
@@ -119,29 +121,29 @@
     <nav class="mobile-menu" id="mobileMenu">
       <a href="/guides/">Guides</a>
       <a href="#route">The route</a>
-      <a href="#film">Film &amp; analysis</a>
+      <a href="#film">Footage &amp; data</a>
       <a href="/analysis/">The data</a>
       <a href="/ladder/">Ladder</a>
       <a href="/tournament/">Tournaments</a>
       <a href="/game/">Play the game</a>
-      <a href="#partner">Partner with us</a>
+      <a href="#partner">Work with us</a>
       <a href="#follow">Follow along</a>
     </nav>
   </header>
 
   <section class="hero">
     <div>
-      <p class="hero-byline"><span class="byline-names">Dave &amp; Louise</span> Two 50-something players travelling the world, chasing better games, better courts, and better versions of our own game.</p>
-      <h1>We chase the best pickleball courts, wherever they are.</h1>
-      <p class="hero-sub">Two paddles, one carry-on, and a habit of finding the best pickleball in every city we land in. We play, we film every match, and we run it through AI to see what the footage won't tell you at first glance.</p>
+      <p class="hero-byline"><span class="byline-names">Dave &amp; Louise</span></p>
+      <h1>We travel to play pickleball. These are the places we've played.</h1>
+      <p class="hero-sub">We're Dave and Louise, two fifty-somethings who learnt to play at our home club in Leeds and now plan our travels around pickleball. Every guide on this site is somewhere we've actually played, with prices, opening times and an honest score out of 10.</p>
       <div class="hero-actions">
         <a class="btn-primary" href="/guides/">Browse 24 city guides</a>
-        <a class="match-link" href="https://instagram.com/pickleballwanderers" target="_blank" rel="noopener">Follow the journey on Instagram →</a>
+        <a class="match-link" href="https://instagram.com/pickleballwanderers" target="_blank" rel="noopener">Follow us on Instagram →</a>
       </div>
     </div>
     <div class="hero-photo">
       <img src="images/hero-courtside.jpg" alt="Dave and Louise courtside at The EDGE, South Burlington, Vermont" loading="eager" fetchpriority="high" width="1200" height="1161">
-      <p class="hero-photo-cap">Every stop gets the same treatment: find the local players, get on court, roll camera, and break the tape down afterward.</p>
+      <p class="hero-photo-cap">Us at The EDGE in South Burlington, Vermont.</p>
     </div>
   </section>
 
@@ -149,7 +151,7 @@
     <div class="pass-seg">
       <div class="label">Current stop</div>
       <div class="city"><a href="/guides/algarve" style="color:inherit;text-decoration:none;">Algarve</a></div>
-      <div class="sub mono">Portugal — on court now</div>
+      <div class="sub mono">Portugal, on court now</div>
     </div>
     <div class="pass-mid">
       <svg viewBox="0 0 120 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -162,98 +164,82 @@
     <div class="pass-seg" style="text-align:right;">
       <div class="label">Next stop</div>
       <div class="city">Kuala Lumpur</div>
-      <div class="sub mono">Malaysia — next up</div>
-    </div>
-    <div class="pass-foot">
-      <span>PARTY OF 2</span>
-      <span>PADDLES: CHECKED &amp; CARRY-ON</span>
-      <span>FOOTAGE: ROLLING</span>
+      <div class="sub mono">Malaysia, next up</div>
     </div>
   </div>
 
   <a class="latest-news" href="/guides/antalya">
     <span class="latest-tag mono">Latest</span>
-    <span>Dave won gold in the 3.5 50+ division at the European Open, Ali Bey Club Manavgat, Antalya — November 2026.</span>
+    <span>Dave won gold in the 3.5 50+ division at the European Open, Ali Bey Club Manavgat, Antalya, in November 2026.</span>
     <span class="latest-link mono">Antalya guide →</span>
   </a>
 
   <section class="section" id="guides">
     <div class="section-head">
-      <h2>Featured City Guides</h2>
-      <p class="desc">Real courts, real details, from the stops we know best. More get added as we go.</p>
+      <h2>Some of our favourites</h2>
+      <p class="desc">Six guides to start with. There are 24 so far, and we add more as we go.</p>
     </div>
     <div class="guide-teasers">
       <a class="guide-teaser" href="/guides/seattle">
         <div class="teaser-media"><img src="images/thumbs/seattle-sideout-tsunami.jpg" alt="Pickleball in Seattle" loading="lazy" width="720" height="540"></div>
         <div class="guide-top"><h3>Seattle</h3><span class="country mono">USA</span></div>
-        <p>Sideout Tsunami is genuinely one of the best indoor venues in North America — 26 courts, gated 4.2+ sessions, six nights well spent.</p>
+        <p>Sideout Tsunami is genuinely one of the best indoor venues in North America. 26 courts and gated 4.2+ sessions.</p>
         <span class="read-more">Read the guide →</span>
       </a>
       <a class="guide-teaser" href="/guides/boston">
         <div class="teaser-media"><img src="images/thumbs/boston-picklebos.jpg" alt="Pickleball in Boston" loading="lazy" width="720" height="540"></div>
         <div class="guide-top"><h3>Boston</h3><span class="country mono">USA</span></div>
-        <p>PickleBOS Charlestown: 10 indoor courts and ability-split open play from $20 — Dave found plenty of games around the 4.0 level.</p>
+        <p>PickleBOS Charlestown: 10 indoor courts and ability-split open play from $20. Dave found plenty of games around the 4.0 level.</p>
         <span class="read-more">Read the guide →</span>
       </a>
       <a class="guide-teaser" href="/guides/edmonton">
         <div class="teaser-media"><img src="images/thumbs/edmonton-sportscentre.jpg" alt="Pickleball in Edmonton" loading="lazy" width="720" height="540"></div>
         <div class="guide-top"><h3>Edmonton</h3><span class="country mono">CANADA</span></div>
-        <p>Surprisingly good, with options at every level — three weeks here covered free outdoor courts, indoor open play, and coaching from Ava Weeks.</p>
+        <p>Surprisingly good, with options at every level. In three weeks we used free outdoor courts, indoor open play, and coaching from Ava Weeks.</p>
         <span class="read-more">Read the guide →</span>
       </a>
       <a class="guide-teaser" href="/guides/danang">
         <div class="teaser-media"><img src="images/thumbs/danang-g4.jpg" alt="Pickleball in Da Nang" loading="lazy" width="720" height="540"></div>
         <div class="guide-top"><h3>Da Nang</h3><span class="country mono">VIETNAM</span></div>
-        <p>One of the best surprises on the route — G4 Pickleball delivered a strong 3.5–4.0 game with none of the membership friction found at the bigger resort clubs.</p>
+        <p>One of our best surprises. G4 Pickleball gave us a strong 3.5–4.0 game with none of the membership friction found at the bigger resort clubs.</p>
         <span class="read-more">Read the guide →</span>
       </a>
       <a class="guide-teaser" href="/guides/bangkok">
         <div class="teaser-media"><img src="images/thumbs/bangkok-asoke.jpg" alt="Pickleball in Bangkok" loading="lazy" width="720" height="540"></div>
         <div class="guide-top"><h3>Bangkok</h3><span class="country mono">THAILAND</span></div>
-        <p>Drop-in play at Asoke Sports Club for ฿150 for two hours, with free public courts at Benchakitti a short walk away — easy access, average courts.</p>
+        <p>Drop-in play at Asoke Sports Club for ฿150 for two hours, with free public courts at Benchakitti a short walk away. Easy to get a game, average courts.</p>
         <span class="read-more">Read the guide →</span>
       </a>
       <a class="guide-teaser" href="/guides/wrexham">
         <div class="teaser-media"><img src="images/thumbs/wrexham-tennis-padel.jpg" alt="Pickleball in Wrexham" loading="lazy" width="720" height="540"></div>
         <div class="guide-top"><h3>Wrexham</h3><span class="country mono">WALES</span></div>
-        <p>A regular UK stop for us — Wrexham Tennis &amp; Padel Centre has grown to 8 courts since pickleball landed here in 2025, with great value and coaching on tap.</p>
+        <p>A regular UK stop for us. Wrexham Tennis &amp; Padel Centre has grown to 8 courts since pickleball landed here in 2025, with great value and coaching on tap.</p>
         <span class="read-more">Read the guide →</span>
       </a>
     </div>
     <a href="/guides/" class="hint" style="display:inline-block; margin-top:20px;">→ Browse all 24 city guides</a>
   </section>
 
-  <section class="section" id="pillars">
+  <section class="section" id="about">
     <div class="section-head">
-      <h2>How we play</h2>
-      <p class="desc">The brand rests on three habits we don't skip, wherever we are in the world.</p>
+      <h2>About us</h2>
     </div>
-    <div class="pillars">
-      <div class="stamp">
-        <div class="stamp-badge"><img src="images/montreal-signage.jpg" alt="Pickle Montreal signage, a stop on the route" loading="lazy" width="675" height="1200"></div>
-        <span class="stamp-caption">Passport stamped</span>
-        <h3>Travel</h3>
-        <p>We build our route around pickleball, not the other way round — chasing the game to wherever the courts and the community are strongest.</p>
+    <div class="split">
+      <div class="col">
+        <p>We live a fairly nomadic life, and pickleball decides a lot of where we go. In each new place we look for the best local games, turn up and play. If it's worth the trip, it gets a guide.</p>
+        <p>We also film our matches and run them through PBVision, an AI tool that tracks every shot. It's shown us things we'd never have spotted ourselves. This year it's helped Dave move from a DUPR of 3.6 to 3.7, and 4.0 is the goal.</p>
+        <p>When we're in the Algarve, we play league for the Liga Algarve Allstars.</p>
       </div>
-      <div class="stamp">
-        <div class="stamp-badge"><img src="images/algarve-court.jpg" alt="Content shot, Algarve court" loading="lazy" width="800" height="1066"></div>
-        <span class="stamp-caption">Rec ● rolling</span>
-        <h3>Film</h3>
-        <p>Every match gets recorded, end to end. Not highlight clips — full games, so there's something real to study when we're done playing.</p>
-      </div>
-      <div class="stamp">
-        <div class="stamp-badge"><img src="images/edmonton-coach-ava.jpg" alt="Training session with coach Ava Weeks" loading="lazy" width="800" height="801"></div>
-        <span class="stamp-caption">AI reviewed</span>
-        <h3>Analyse</h3>
-        <p>The footage goes through AI analysis after every session — shot patterns, positioning, what actually won or lost the point.</p>
+      <div class="col">
+        <img class="about-photo" src="images/antalya-european-open-gold.jpg" alt="Dave with his 3.5 50+ gold medal at the European Open, Ali Bey Club Manavgat, November 2026" loading="lazy" width="900" height="1200">
       </div>
     </div>
   </section>
 
   <section class="section route" id="route">
     <div class="section-head">
-      <h2>Courts we've chased</h2>
-      <p class="desc">A running line of where the paddles have been. It only ever gets longer.</p>
+      <h2>Where we've played</h2>
+      <p class="desc">Every stop so far, in order. Underlined names have a guide.</p>
     </div>
     <div class="route-line">
       <div class="route-track"></div>
@@ -292,32 +278,21 @@
       <div class="route-stop"><div class="dot"></div><a class="city linked" href="/guides/algarve">Algarve</a><div class="country mono">PORTUGAL — NOW</div></div>
       <div class="route-stop"><div class="dot"></div><div class="city">Kuala Lumpur</div><div class="country mono">MALAYSIA — NEXT</div></div>
     </div>
-    <p class="route-note">Scroll to see the full run — from Toronto to Kuala Lumpur, with a stack of stops across Southeast Asia, Turkey, Iberia, India and North America in between. Underlined stops have a short guide — tap the name.</p>
   </section>
 
   <section class="section" id="film">
     <div class="section-head">
-      <h2>The footage does the arguing</h2>
-      <p class="desc">Two parts to every stop: what we shoot, and what the AI finds in it afterward.</p>
+      <h2>What the footage showed us</h2>
+      <p class="desc">We've put 69 games through PBVision: 4,478 shots across 12 venues in six countries. Once we started drilling the fourth shot, it became the shot we improved most.</p>
     </div>
     <div class="split">
       <div class="col">
-        <h3>On camera, every point</h3>
-        <p>A fixed sideline camera runs for the full match — no editing mid-game, no cherry-picked rallies. It's the same setup whether we're on a rooftop court in Bangkok or a converted tennis court in Portugal.</p>
-        <div class="video-embed">
+        <div class="video-embed" style="margin-top:0;">
           <iframe src="https://www.youtube-nocookie.com/embed/CVs_R9H5FaM" title="Pickleball Wanderers match clip" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe>
         </div>
-        <div class="reel">
-          <div><img src="images/edmonton-coach-ava.jpg" alt="Session with coach Ava Weeks in Edmonton" loading="lazy" width="800" height="801"><span>EDMONTON</span></div>
-          <div><img src="images/montreal-signage.jpg" alt="Pickleball Montreal court" loading="lazy" width="675" height="1200"><span>MONTREAL</span></div>
-          <div><img src="images/algarve-court.jpg" alt="Algarve court, ball-eyes moment" loading="lazy" width="800" height="1066"><span>ALGARVE</span></div>
-        </div>
-        <p style="margin-top:14px; font-size:12.5px; color:var(--ink-soft);">Edmonton session with local coach Ava Weeks — one of many local players and coaches along the route.</p>
       </div>
       <div class="col">
-        <h3>Then the AI takes a pass</h3>
-        <p>Every recorded match gets run through AI analysis — shot selection, court coverage, where points are actually being won and lost. It's how the travel doubles as training.</p>
-        <div class="rating-card">
+        <div class="rating-card" style="margin-top:0;">
           <div class="rating-top">
             <span class="label">DUPR rating</span>
             <span class="value mono">3.7 → 4.0</span>
@@ -328,17 +303,9 @@
             <span>TARGET: 4.0</span>
           </div>
         </div>
-
-        <p style="margin-top:16px;"><a class="match-link" href="/analysis/">See what the AI found across 69 games →</a></p>
       </div>
     </div>
-  </section>
-
-  <section class="section" id="analysis">
-    <div class="section-head">
-      <h2>69 games, every shot analysed</h2>
-      <p class="desc">4,478 shots from 12 venues in six countries, run through PBVision's AI. The headline: once we started drilling the fourth shot, it became our most improved shot.</p>
-    </div>
+    <div style="height:28px"></div>
     <div class="data-teaser">
       <div><span class="stat-value mono">4,478</span><span class="stat-label">Shots analysed</span></div>
       <div><span class="stat-value mono">12</span><span class="stat-label">Venues filmed</span></div>
@@ -352,26 +319,8 @@
 
   <section class="section" id="partner">
     <div class="section-head">
-      <h2>Partner with us</h2>
-      <p class="desc">Clubs, brands, and gear makers along the route — here's what working together looks like.</p>
-    </div>
-    <div class="split">
-      <div class="col">
-        <h3>What you get</h3>
-        <p>A featured stop on the route: real match footage, an AI-analysed breakdown, and a shoutout to your court, club, or gear — shared with a following that spans continents, not just one city's scene. No staged content, we actually play there.</p>
-      </div>
-      <div class="col">
-        <h3>How it works</h3>
-        <p>Reach out before we're in your city, or before your product ships out. We work out what a feature looks like around the stops already on the route — a match, a clinic, a gear review, whatever fits.</p>
-      </div>
-    </div>
-    <div class="partner-list">
-      <span>Clubs &amp; facilities</span>
-      <span>Paddles &amp; balls</span>
-      <span>Travel &amp; accommodation</span>
-      <span>Clothing &amp; footwear</span>
-      <span>Coaching &amp; training</span>
-      <span>Tourism destinations</span>
+      <h2>Work with us</h2>
+      <p class="desc">If you run a club, make kit or promote a destination and would like us to visit, get in touch. We only feature places we've played and gear we've used, and we'll say what we honestly think.</p>
     </div>
     <div class="cta-row" style="margin-top:28px;">
       <a class="btn-primary" href="https://ig.me/m/pickleballwanderers" target="_blank" rel="noopener">DM us on Instagram</a>
@@ -380,10 +329,10 @@
   </section>
 
   <section class="cta" id="follow">
-    <h2>Come along for the next court.</h2>
+    <h2>Follow along</h2>
+    <p class="desc" style="margin:10px 0 0;">We post on Instagram as we go: new courts, new matches and the results, good and bad.</p>
     <div class="cta-row">
       <a class="btn-primary" href="https://instagram.com/pickleballwanderers" target="_blank" rel="noopener">Follow @pickleballwanderers</a>
-      <span class="hint" style="font-size:14px; color:var(--ink-soft);">New stops posted as we land.</span>
     </div>
   </section>
 
@@ -396,7 +345,7 @@
       <a href="/stories/what-ai-analysis-taught-us">Our AI story</a>
       <a href="/ladder/">Ladder</a>
       <a href="/tournament/">Tournaments</a>
-      <a href="#partner">Partner with us</a>
+      <a href="#partner">Work with us</a>
       <a href="https://thepickleballwise.com/pickleball-places-to-play/" target="_blank" rel="noopener">Find more places to play</a>
       <a href="https://instagram.com/pickleballwanderers" target="_blank" rel="noopener">Instagram</a>
       <a href="mailto:pickleballwanderers@gmail.com">Email</a>
